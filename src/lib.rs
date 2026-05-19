@@ -2213,6 +2213,7 @@ impl Build {
         }
     }
 
+    /// Get the archiver command
     pub fn get_ar(&self) -> Result<(Command, String), Error> {
         if let Some(ref p) = self.archiver {
             let name = p.file_name().and_then(|s| s.to_str()).unwrap_or("ar");
